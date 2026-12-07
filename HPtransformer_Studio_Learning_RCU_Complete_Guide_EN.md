@@ -283,25 +283,3 @@ The following diagram summarizes the corrected flow. Learning controls updates t
 | Green | Prediction / Generation | Output computation. | May continue with Learning OFF if enabled. |
 | Red | Discard | Candidate cancellation. | Published runtime remains unchanged. |
 | Gray | Learning OFF | Disables the learning path. | Does not necessarily stop all other adaptive mechanisms. |
-
-## 16. Studio Screenshots
-
-The screenshots below illustrate the compact Studio layout. The source screenshot is low resolution and was enlarged for print in the original guide.
-
-![Graphs page overview](assets_learning_rcu/media/image3.png)
-
-**Figure 2.** General view of the Graphs page in `HPTransformerStudio`.
-
-### 16.1 Navigation and Top Controls
-
-![Navigation controls](assets_learning_rcu/media/image4.png)
-
-**Figure 3.** Navigation among Dashboard, Controls, Morphing, Graphs, Heatmaps, and RCU.
-
-### 16.2 Operational Area
-
-![Metric graphs](assets_learning_rcu/media/image5.png)
-
-**Figure 4.** Five time-series metrics: Loss, Surprise, Entropy, Memory Recall, and Trajectory Recall.
-
-For a future documentation release, use separate native-resolution captures of Dashboard, Graphs, Heatmaps, Morphing, and RCU Snapshots.
