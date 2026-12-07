@@ -1068,14 +1068,7 @@ When reporting a problem, include:
 
 ## License
 
-No license should be assumed unless a `LICENSE` file is included in this repository.
-
-Before distributing the project broadly, choose and add an explicit license such as:
-
-- **MIT** for permissive reuse
-- **GPL-3.0** if redistributed modifications should remain free software
-
-Update this section after selecting the project license.
+See the repository's `LICENSE` file for details.
 
 ---
 
