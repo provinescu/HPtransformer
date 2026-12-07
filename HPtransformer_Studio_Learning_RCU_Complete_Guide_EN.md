@@ -263,9 +263,7 @@ Discard      = abandons the candidate
 
 ## 15. Learning/RCU Flow
 
-The following diagram summarizes the corrected flow. Learning controls updates to the training runtime. RCU keeps a stable published version until the Prepare, Commit, and Publish cycle is completed.
-
-![Corrected Learning and RCU flow](assets_learning_rcu/media/image2.png)
+Learning controls updates to the training runtime. RCU keeps a stable published version until the Prepare, Commit, and Publish cycle is completed.
 
 **Figure 1.** Separation of learning, candidate version, and published runtime.
 
